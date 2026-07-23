@@ -2,7 +2,12 @@
 
 This repository is the canonical, version-controlled collection of personal agent skills.
 
-The runtime path `~/.agents/skills` is a symlink to [`skills/`](skills/), so skills added here are available to agents automatically.
+This repository is exposed to both runtimes through symlinks:
+
+- OpenCode/Codex: `~/.agents/skills` → [`skills/`](skills/)
+- Claude Code: `~/.claude/skills` → [`skills/`](skills/)
+
+Skills added here are therefore available to both runtimes automatically.
 
 ## Adding a skill
 
